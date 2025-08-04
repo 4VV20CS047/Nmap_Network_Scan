@@ -1,0 +1,146 @@
+ls
+ls -l
+rm Dell
+ls
+ls -l
+mkdir dir-1
+ls
+mkdir dir-1/dir-2
+ls
+ls -l
+cd dir-1
+cd dir-1/dir-2
+cd dir-2
+mkdir dir-1/dir-2
+clear
+mkdir dir-1
+cd dir-1/dir-2
+clear
+cd ../../
+cd ~/dir-1/dir-2
+cd ../../
+cp dir-1
+clear
+cd dir-1/dir-2
+rmdir dir-1
+cp dir-1
+cp --help
+cd --copy-content
+--copy content
+clear
+rm -r dir-1
+\clear
+ld
+cleat
+clear
+ls
+ls -l
+cd dir-1/dir-2
+clear
+cd ~/dir-1/dir-2
+cd ../../
+ls
+ls -l
+history
+cd ..
+ls
+ls -l
+cd ../
+https://start.parrotsec.org/?v=6.2https://start.parrotsec.org/?v=6.2
+cleat
+clear
+su root
+sudo su root
+cd
+sudo deluser harish
+cd ..
+ls
+sudo deluser harish
+sudo kill -9 1409
+cd
+passwd harish
+su root
+passwd
+su root
+su user
+sudo su
+sudo su root
+cd
+pwd
+cd /root
+cd ../
+cat /etc/sudoers
+sudo su root
+ls
+cd ..
+ls
+sudo deluser
+sudo deluser anish
+ls
+sudo su anish
+ls
+cd
+ls -1
+mkdir anish
+touch har
+ls
+ls -l
+chmod u+x har
+ls -l
+chmod g+w har
+chmod o-r har
+ls -l
+history
+chmod o+rwx har
+ls -l
+cat har
+cat dell
+chmod g-rw har
+ls -l
+cat har
+echo ani > har
+cat har
+chmod ugo-x *
+ls -l
+chmod ugo+x D*
+ls -l
+chmod o-rwx *s
+ls -l
+chmod u+rwx *
+ls -l
+history
+chmod ugo+x * .php
+history
+chmod --help
+cmd -R
+ls -m
+chmod -c
+chmod -R,
+chmod help
+chmod --help
+chmod --c
+chmod --help
+man nmap
+q
+man ls
+clear
+ls
+touch hm
+ls
+echo ani > hm
+cat hm
+echo werhg
+echo har
+clear
+echo har > ani
+clear
+cd tor-browser
+ls
+cd Downloads
+ls
+cd tor-browser
+ls
+./start-tor-browser.desktop
+clear
+sudo su
+history -w ~/Desktop/day-3

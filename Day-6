@@ -1,0 +1,227 @@
+ls
+ls -l
+rm Dell
+ls
+ls -l
+mkdir dir-1
+ls
+mkdir dir-1/dir-2
+ls
+ls -l
+cd dir-1
+cd dir-1/dir-2
+cd dir-2
+mkdir dir-1/dir-2
+clear
+mkdir dir-1
+cd dir-1/dir-2
+clear
+cd ../../
+cd ~/dir-1/dir-2
+cd ../../
+cp dir-1
+clear
+cd dir-1/dir-2
+rmdir dir-1
+cp dir-1
+cp --help
+cd --copy-content
+--copy content
+clear
+rm -r dir-1
+\clear
+ld
+cleat
+clear
+ls -l
+cd dir-1/dir-2
+clear
+cd ~/dir-1/dir-2
+cd ../../
+ls
+ls -l
+history
+cd ..
+ls
+ls -l
+cd ../
+https://start.parrotsec.org/?v=6.2https://start.parrotsec.org/?v=6.2
+cleat
+clear
+su root
+sudo su root
+cd
+sudo deluser harish
+cd ..
+ls
+sudo deluser harish
+sudo kill -9 1409
+cd
+passwd harish
+su root
+passwd
+su root
+su user
+sudo su
+sudo su root
+cd
+pwd
+cd /root
+cd ../
+cat /etc/sudoers
+sudo su root
+ls
+cd ..
+ls
+sudo deluser
+sudo deluser anish
+ls
+sudo su anish
+ls
+cd
+ls -1
+mkdir anish
+touch har
+ls
+ls -l
+chmod u+x har
+ls -l
+chmod g+w har
+chmod o-r har
+ls -l
+history
+chmod o+rwx har
+ls -l
+cat har
+cat dell
+chmod g-rw har
+ls -l
+cat har
+echo ani > har
+cat har
+chmod ugo-x *
+ls -l
+chmod ugo+x D*
+ls -l
+chmod o-rwx *s
+ls -l
+chmod u+rwx *
+ls -l
+history
+chmod ugo+x * .php
+history
+chmod --help
+cmd -R
+ls -m
+chmod -c
+chmod -R,
+chmod help
+chmod --help
+chmod --c
+chmod --help
+man nmap
+q
+man ls
+clear
+ls
+ls -l
+man nmap
+chmod --help
+chmod --changes
+cat har
+su root
+exit
+sudo su
+history -w ~/Desktop/day-4
+clear
+exit
+maps.google.com
+clear
+git clone https://github.com/aboul3la/Sublist3r.git
+ls
+cd Sublist3r
+ls
+pluma README.md
+pip install -r requirements.txt
+pip install -r requirements.txt --break-system-packages
+ls
+python3 sublist3r.py --help
+python sublist3r.py -d tesla.com -o ~/Desktop/domain-tesla.txt
+python3 sublist3r.py -d tesla.com -o ~/Desktop/domain-tesla.txt
+python3 sublist3r.py -d bmw.com
+python3 sublist3r.py -d bmw.com -o ~/Desktop/domain-bmw.txt
+history
+clear
+cd
+theHarvester --help
+theHarvester -d microsoft.com -l 300 -b all
+sudo pluma /etc/theHarvester/api-keys.yaml
+clear
+history
+pip install -r requirements.txt
+pip install -r requirements.txt --break-system-packages
+ls
+python sublist3r.py --help
+python3 sublist3r.py --help
+cd Sublist3r
+python3 sublist3r.py --help
+git clone https://github.com/Kecatoca/Infoga.git
+cd infoga
+cd Infoga
+ls
+python3 infoga.py --help
+python3 infoga.py -d infosys.com -v 3
+python3 infoga.py -d vvce.ac.in -v3
+python3 infoga.py -d mahadevanish@gmail.com -v 3
+sudo su harish
+cleat
+clear
+sudo ifconfig
+ping 192.168.0.61
+ping 192.168.0.61.1
+ping 192.168.0.61.2
+ping 192.168.0.2
+ping 192.168.0.3
+ping 192.168.0.4
+fping --help
+fping -aqg 192.168.1.0/24
+history
+exit
+cd Downloads/
+ls
+sudo dpkg -l ipscan_3.9.1_amd64.deb
+sudo dpkg -i ipscan_3.9.1_amd64.deb
+ls
+ping 192.168.0.255
+history
+sudo nmap 192.168.0.61.1
+ping 192.168.0.36
+sudo nmap 192.168.0.36
+sudo nmap 192.168.0.36 -sn
+sudo nmap 192.168.0.36 -sT
+sudo nmap 192.168.0.36 -sn -vv
+sudo nmap 192.168.0.36 -sT -vv
+sudo nmap 192.168.0.36 -sT -sS
+sudo nmap 192.168.0.36 -sS
+sudo nmap 192.168.0.36 -sS -vv
+sudo nmap 192.168.0.36 -sN
+sudo nmap 192.168.0.36 -sN -vv
+hitory -d 245
+history -d 245
+history 
+history -d 245
+history -d 36
+history
+sudo nmap 192.168.0.36 -sU
+sudo nmap 192.168.0.36 -sU -T 5
+sudo nmap 192.168.0.36 -p 21 -sS
+sudo nmap 192.168.0.36 -p 1-100 -sF
+sudo nmap 192.168.0.36 -T 5 -p- -sT
+sudo nmap 192.168.0.36 -sV
+sudo nmap 192.168.0.36 -A
+sudo nmap 192.168.0.36 -A -vv -p 21 -oX ~/Desktop/nmap-agressive.txt
+sudo nmap 192.168.0.36 -A -vv -p 21 -oX ~/Desktop/nmap-agressive.xml
+history
+history -w ~/Desktop
+sudo nmap 192.168.0.0/24 -sT -T 5 -oX ~/Desktop/n.w-scan
+history -w ~/Desktop/Day-6

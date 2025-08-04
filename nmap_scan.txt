@@ -1,0 +1,27 @@
+# Nmap 7.94SVN scan initiated Mon Aug  4 14:32:26 2025 as: nmap -sS -oN nmap_scan.txt 10.0.2.15/24
+Nmap scan report for 10.0.2.2
+Host is up (0.0033s latency).
+Not shown: 994 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+5357/tcp open  wsdapi
+6646/tcp open  unknown
+7070/tcp open  realserver
+8080/tcp open  http-proxy
+MAC Address: 52:55:0A:00:02:02 (Unknown)
+
+Nmap scan report for 10.0.2.3
+Host is up (0.0026s latency).
+Not shown: 999 filtered tcp ports (net-unreach)
+PORT   STATE SERVICE
+53/tcp open  domain
+MAC Address: 52:55:0A:00:02:03 (Unknown)
+
+Nmap scan report for 10.0.2.15
+Host is up (0.0000030s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+
+# Nmap done at Mon Aug  4 14:32:33 2025 -- 256 IP addresses (3 hosts up) scanned in 6.84 seconds

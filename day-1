@@ -1,0 +1,22 @@
+pwd
+hostname
+ls
+ls -l
+cd Downloads
+cd ..
+ls
+touch Dell
+touch dell
+ls
+ls -l
+cat Dell
+pluma dell
+echo this is a demo text 1 > Dell
+cat Dell
+echo this is a demo text 2 > Dell
+cat Dell
+echo this is a demo text 3 >> Dell
+cat Dell
+clear
+history
+history -w ~/Desktop/day-1

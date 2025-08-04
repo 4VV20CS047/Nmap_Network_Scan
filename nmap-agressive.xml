@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Mon Apr 14 16:40:43 2025 as: nmap -A -vv -p 21 -oX /home/harish/Desktop/nmap-agressive.xml 192.168.0.36 -->
+<nmaprun scanner="nmap" args="nmap -A -vv -p 21 -oX /home/harish/Desktop/nmap-agressive.xml 192.168.0.36" start="1744629043" startstr="Mon Apr 14 16:40:43 2025" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="21"/>
+<verbose level="2"/>
+<debugging level="0"/>
+<taskbegin task="NSE" time="1744629043"/>
+<taskend task="NSE" time="1744629043"/>
+<taskbegin task="NSE" time="1744629043"/>
+<taskend task="NSE" time="1744629043"/>
+<taskbegin task="NSE" time="1744629043"/>
+<taskend task="NSE" time="1744629043"/>
+<taskbegin task="ARP Ping Scan" time="1744629043"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.0.36" addrtype="ipv4"/>
+<address addr="08:00:27:BA:FC:90" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<taskend task="ARP Ping Scan" time="1744629043" extrainfo="1 total hosts"/>
+<taskbegin task="Parallel DNS resolution of 1 host." time="1744629043"/>
+<taskend task="Parallel DNS resolution of 1 host." time="1744629043"/>
+<taskbegin task="SYN Stealth Scan" time="1744629043"/>
+<taskend task="SYN Stealth Scan" time="1744629043" extrainfo="1 total ports"/>
+<taskbegin task="Service scan" time="1744629043"/>
+<taskend task="Service scan" time="1744629044" extrainfo="1 service on 1 host"/>
+<taskbegin task="NSE" time="1744629047"/>
+<taskend task="NSE" time="1744629048"/>
+<taskbegin task="NSE" time="1744629048"/>
+<taskend task="NSE" time="1744629048"/>
+<taskbegin task="NSE" time="1744629048"/>
+<taskend task="NSE" time="1744629048"/>
+<host starttime="1744629043" endtime="1744629048"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.0.36" addrtype="ipv4"/>
+<address addr="08:00:27:BA:FC:90" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ftp" product="vsftpd" version="2.3.4" ostype="Unix" method="probed" conf="10"><cpe>cpe:/a:vsftpd:vsftpd:2.3.4</cpe></service><script id="ftp-anon" output="Anonymous FTP login allowed (FTP code 230)"/><script id="ftp-syst" output="&#xa;  STAT: &#xa;FTP server status:&#xa;     Connected to 192.168.0.61&#xa;     Logged in as ftp&#xa;     TYPE: ASCII&#xa;     No session bandwidth limit&#xa;     Session timeout in seconds is 300&#xa;     Control connection is plain text&#xa;     Data connections will be plain text&#xa;     vsFTPd 2.3.4 - secure, fast, stable&#xa;End of status"><elem key="STAT">&#xa;FTP server status:&#xa;     Connected to 192.168.0.61&#xa;     Logged in as ftp&#xa;     TYPE: ASCII&#xa;     No session bandwidth limit&#xa;     Session timeout in seconds is 300&#xa;     Control connection is plain text&#xa;     Data connections will be plain text&#xa;     vsFTPd 2.3.4 - secure, fast, stable&#xa;End of status</elem>
+</script></port>
+</ports>
+<os><portused state="open" proto="tcp" portid="21"/>
+<portused state="closed" proto="udp" portid="31211"/>
+<osmatch name="Linux 2.6.9 - 2.6.33" accuracy="100" line="59352">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="2.6.X" accuracy="100"><cpe>cpe:/o:linux:linux_kernel:2.6</cpe></osclass>
+</osmatch>
+<osfingerprint fingerprint="OS:SCAN(V=7.94SVN%E=4%D=4/14%OT=21%CT=%CU=31211%PV=Y%DS=1%DC=D%G=N%M=080027&#xa;OS:%TM=67FCED38%P=x86_64-pc-linux-gnu)SEQ(SP=C7%GCD=1%ISR=C6%TI=Z%CI=Z%II=I&#xa;OS:%TS=7)SEQ(SP=C8%GCD=1%ISR=C6%TI=Z%CI=Z%II=RI%TS=7)OPS(O1=M5B4ST11NW5%O2=&#xa;OS:M5B4ST11NW5%O3=M5B4NNT11NW5%O4=M5B4ST11NW5%O5=M5B4ST11NW5%O6=M5B4ST11)WI&#xa;OS:N(W1=16A0%W2=16A0%W3=16A0%W4=16A0%W5=16A0%W6=16A0)ECN(R=Y%DF=Y%T=40%W=16&#xa;OS:D0%O=M5B4NNSNW5%CC=N%Q=)T1(R=Y%DF=Y%T=40%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3&#xa;OS:(R=Y%DF=Y%T=40%W=16A0%S=O%A=S+%F=AS%O=M5B4ST11NW5%RD=0%Q=)T4(R=Y%DF=Y%T=&#xa;OS:40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T5(R=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0&#xa;OS:%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T7(R=Y%DF=Y%T=40%W=0%S=Z&#xa;OS:%A=S+%F=AR%O=%RD=0%Q=)U1(R=Y%DF=N%T=40%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=G&#xa;OS:%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=40%CD=S)&#xa;"/>
+</os>
+<uptime seconds="6773" lastboot="Mon Apr 14 14:47:55 2025"/>
+<distance value="1"/>
+<tcpsequence index="199" difficulty="Good luck!" values="AE616C67,AEBF38DF,AEB4D30D,AEB679DC,AEABA51C,AF10CA18"/>
+<ipidsequence class="All zeros" values="0,0,0,0,0,0"/>
+<tcptssequence class="100HZ" values="A5506,A550B,A5515,A5525,A5529,A5538"/>
+<trace>
+<hop ttl="1" ipaddr="192.168.0.36" rtt="41.36"/>
+</trace>
+<times srtt="41356" rttvar="25772" to="144444"/>
+</host>
+<taskbegin task="NSE" time="1744629048"/>
+<taskend task="NSE" time="1744629048"/>
+<taskbegin task="NSE" time="1744629048"/>
+<taskend task="NSE" time="1744629048"/>
+<taskbegin task="NSE" time="1744629048"/>
+<taskend task="NSE" time="1744629048"/>
+<runstats><finished time="1744629048" timestr="Mon Apr 14 16:40:48 2025" summary="Nmap done at Mon Apr 14 16:40:48 2025; 1 IP address (1 host up) scanned in 5.11 seconds" elapsed="5.11" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
